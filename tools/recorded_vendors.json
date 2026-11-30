@@ -572,6 +572,25 @@
   "y": 52.9,
   "zone": "Stormwind City"
  },
+ "5512": {
+  "items": {
+   "12162": {
+    "limited": false,
+    "name": "Plans Hardened Iron Shortsword",
+    "price": 3000,
+    "prof": "Blacksmithing",
+    "rep": null
+   }
+  },
+  "map": 1453,
+  "name": "Kaita Deepforge",
+  "side": "alliance",
+  "sub": "Dwarven District",
+  "t": 1795989433,
+  "x": 63.3,
+  "y": 37.7,
+  "zone": "Stormwind City"
+ },
  "5565": {
   "items": {
    "252783": {

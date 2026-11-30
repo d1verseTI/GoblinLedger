@@ -501,48 +501,6 @@
    ]
   },
   {
-   "item": 9304,
-   "prof": "Alchemy",
-   "skill": 225,
-   "spell": "Transmute: Iron to Gold",
-   "vendors": [
-    {
-     "limited": false,
-     "map": 1446,
-     "npc": "Alchemist Pestlezugg",
-     "npcID": 5594,
-     "price": 8000,
-     "rep": null,
-     "side": "both",
-     "town": "Gadgetzan",
-     "x": 50.9,
-     "y": 27.0,
-     "zone": "Tanaris"
-    }
-   ]
-  },
-  {
-   "item": 9305,
-   "prof": "Alchemy",
-   "skill": 225,
-   "spell": "Transmute: Mithril to Truesilver",
-   "vendors": [
-    {
-     "limited": false,
-     "map": 1446,
-     "npc": "Alchemist Pestlezugg",
-     "npcID": 5594,
-     "price": 8421,
-     "rep": null,
-     "side": "both",
-     "town": "Gadgetzan",
-     "x": 50.9,
-     "y": 27.0,
-     "zone": "Tanaris"
-    }
-   ]
-  },
-  {
    "item": 9302,
    "prof": "Alchemy",
    "skill": 245,
@@ -1224,7 +1182,7 @@
   {
    "item": 10858,
    "prof": "Blacksmithing",
-   "skill": 130,
+   "skill": 155,
    "spell": "Solid Iron Maul",
    "vendors": [
     {
@@ -1271,7 +1229,7 @@
   {
    "item": 12162,
    "prof": "Blacksmithing",
-   "skill": 135,
+   "skill": 160,
    "spell": "Hardened Iron Shortsword",
    "vendors": [
     {
@@ -1318,7 +1276,7 @@
   {
    "item": 12163,
    "prof": "Blacksmithing",
-   "skill": 155,
+   "skill": 180,
    "spell": "Moonsteel Broadsword",
    "vendors": [
     {
@@ -1339,7 +1297,7 @@
   {
    "item": 12164,
    "prof": "Blacksmithing",
-   "skill": 160,
+   "skill": 185,
    "spell": "Massive Iron Axe",
    "vendors": [
     {
@@ -1373,7 +1331,7 @@
   {
    "item": 6047,
    "prof": "Blacksmithing",
-   "skill": 165,
+   "skill": 190,
    "spell": "Golden Scale Coif",
    "vendors": [
     {
@@ -1394,7 +1352,7 @@
   {
    "item": 7995,
    "prof": "Blacksmithing",
-   "skill": 190,
+   "skill": 215,
    "spell": "Mithril Plate Bracers",
    "vendors": [
     {
@@ -1428,7 +1386,7 @@
   {
    "item": 8030,
    "prof": "Blacksmithing",
-   "skill": 230,
+   "skill": 255,
    "spell": "Ebon Shiv",
    "vendors": [
     {
@@ -1449,7 +1407,7 @@
   {
    "item": 12819,
    "prof": "Blacksmithing",
-   "skill": 250,
+   "skill": 275,
    "spell": "Ornate Thorium Handaxe",
    "vendors": [
     {
@@ -1470,7 +1428,7 @@
   {
    "item": 12823,
    "prof": "Blacksmithing",
-   "skill": 255,
+   "skill": 280,
    "spell": "Huge Thorium Battleaxe",
    "vendors": [
     {
@@ -1491,7 +1449,7 @@
   {
    "item": 19203,
    "prof": "Blacksmithing",
-   "skill": 265,
+   "skill": 290,
    "spell": "Girdle of the Dawn",
    "vendors": [
     {
@@ -1538,7 +1496,7 @@
   {
    "item": 17051,
    "prof": "Blacksmithing",
-   "skill": 270,
+   "skill": 295,
    "spell": "Dark Iron Bracers",
    "vendors": [
     {
@@ -1559,7 +1517,7 @@
   {
    "item": 17049,
    "prof": "Blacksmithing",
-   "skill": 270,
+   "skill": 295,
    "spell": "Fiery Chain Girdle",
    "vendors": [
     {
@@ -2047,7 +2005,7 @@
   {
    "item": 20758,
    "prof": "Enchanting",
-   "skill": 5,
+   "skill": 45,
    "spell": "Minor Wizard Oil",
    "vendors": [
     {
@@ -4197,7 +4155,7 @@
   {
    "item": 18731,
    "prof": "Leatherworking",
-   "skill": 125,
+   "skill": 150,
    "spell": "Heavy Leather Ball",
    "vendors": [
     {
@@ -5074,7 +5032,7 @@
   {
    "item": 19202,
    "prof": "Leatherworking",
-   "skill": 265,
+   "skill": 290,
    "spell": "Heavy Timbermaw Belt",
    "vendors": [
     {
@@ -5158,7 +5116,7 @@
   {
    "item": 12703,
    "prof": "Leatherworking",
-   "skill": 270,
+   "skill": 295,
    "spell": "Storm Gauntlets",
    "vendors": [
     {
@@ -5179,7 +5137,7 @@
   {
    "item": 19204,
    "prof": "Leatherworking",
-   "skill": 295,
+   "skill": 300,
    "spell": "Heavy Timbermaw Boots",
    "vendors": [
     {
@@ -5221,7 +5179,7 @@
   {
    "item": 19329,
    "prof": "Leatherworking",
-   "skill": 295,
+   "skill": 300,
    "spell": "Golden Mantle of the Dawn",
    "vendors": [
     {
@@ -6682,7 +6640,7 @@
   {
    "item": 10318,
    "prof": "Tailoring",
-   "skill": 200,
+   "skill": 240,
    "spell": "Admiral's Hat",
    "vendors": [
     {
@@ -6926,7 +6884,7 @@
   {
    "item": 19216,
    "prof": "Tailoring",
-   "skill": 255,
+   "skill": 290,
    "spell": "Argent Boots",
    "vendors": [
     {
@@ -7036,7 +6994,7 @@
   {
    "item": 19217,
    "prof": "Tailoring",
-   "skill": 290,
+   "skill": 300,
    "spell": "Argent Shoulders",
    "vendors": [
     {
@@ -9008,40 +8966,6 @@
      "x": 81.0,
      "y": 30.8,
      "zone": "Undercity"
-    }
-   ]
-  },
-  {
-   "item": 4609,
-   "prof": "Cooking",
-   "skill": 175,
-   "spell": "Barbecued Buzzard Wing",
-   "vendors": [
-    {
-     "limited": false,
-     "map": 1417,
-     "npc": "Narj Deepslice",
-     "npcID": 2814,
-     "price": 1000,
-     "rep": null,
-     "side": "alliance",
-     "town": "Refuge Pointe",
-     "x": 45.5,
-     "y": 47.6,
-     "zone": "Arathi Highlands"
-    },
-    {
-     "limited": true,
-     "map": 1443,
-     "npc": "Super-Seller 680",
-     "npcID": 12246,
-     "price": 1000,
-     "rep": null,
-     "side": "both",
-     "town": null,
-     "x": 40.5,
-     "y": 79.3,
-     "zone": "Desolace"
     }
    ]
   },
@@ -12303,5 +12227,5 @@
   "9998": 4815,
   "9999": 4832
  },
- "synced": "2026-11-22"
+ "synced": "2026-11-30"
 }
