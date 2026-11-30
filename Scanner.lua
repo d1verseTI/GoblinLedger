@@ -42,31 +42,37 @@ local function WantsPrice(id)
     return id ~= nil
 end
 
+-- The Forever AH server searches by name and matches any item whose name CONTAINS the
+-- search ("Healing Potion" also returns "Minor Healing Potion"), so results for one item can
+-- hold auctions of other items. Only keep results that really are the item we asked for.
+local function LinkID(link)
+    return link and tonumber(link:match("item:(%d+)"))
+end
+
+local function IsItem(want, r)
+    local got = r.itemID or (r.itemKey and r.itemKey.itemID) or LinkID(r.itemLink)
+    return got == nil or got == want
+end
+
 local function ReadCommodity(itemID)
     if not itemID then return end
-    if ns.Flips then
-        local n = AH.GetNumCommoditySearchResults(itemID) or 0
-        if n > 0 or AH.HasFullCommoditySearchResults(itemID) then
-            local list = {}
-            for i = 1, n do
-                local r = AH.GetCommoditySearchResultInfo(itemID, i)
-                if r and r.unitPrice and r.quantity and not r.containsOwnerItem then
+    local n = AH.GetNumCommoditySearchResults(itemID) or 0
+    local complete = n > 0 or AH.HasFullCommoditySearchResults(itemID)
+    if complete then
+        local list, minBuy, qty = {}, nil, 0
+        for i = 1, n do
+            local r = AH.GetCommoditySearchResultInfo(itemID, i)
+            if r and r.unitPrice and r.quantity and IsItem(itemID, r) then
+                qty = qty + r.quantity
+                if not minBuy or r.unitPrice < minBuy then minBuy = r.unitPrice end
+                if not r.containsOwnerItem then
                     list[#list + 1] = { buy = r.unitPrice * r.quantity, n = r.quantity }
                 end
             end
-            ns.Flips.SetAuctions(itemID, list, "search")
         end
-    end
-    if WantsPrice(itemID) then
-        local n = AH.GetNumCommoditySearchResults(itemID) or 0
-        if n == 0 then
-            if AH.HasFullCommoditySearchResults(itemID) then ns.SetPrice(itemID, nil, nil, 0) end
-        else
-            local first = AH.GetCommoditySearchResultInfo(itemID, 1)
-            local qty = AH.GetCommoditySearchResultsQuantity and AH.GetCommoditySearchResultsQuantity(itemID) or (first and first.quantity)
-            if first and first.unitPrice then
-                ns.SetPrice(itemID, first.unitPrice, nil, qty)  -- commodities have no bids
-            end
+        if ns.Flips then ns.Flips.SetAuctions(itemID, list, "search") end
+        if WantsPrice(itemID) then
+            ns.SetPrice(itemID, minBuy, nil, qty)  -- commodities have no bids; nil = none listed
         end
     end
     if S.pending == itemID then S.pending = nil end
@@ -84,7 +90,7 @@ local function ReadItem(itemKey)
         local myGUID = UnitGUID("player")
         for i = 1, n do
             local d = AH.GetItemSearchResultInfo(itemKey, i)
-            if d then
+            if d and IsItem(itemID, d) then
                 local q = math.max(1, d.quantity or 1)
                 qty = qty + q
                 if d.buyoutAmount and d.buyoutAmount > 0 then
