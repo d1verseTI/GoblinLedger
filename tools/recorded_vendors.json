@@ -265,6 +265,46 @@
   "y": 33.7,
   "zone": "Ironforge"
  },
+ "260570": {
+  "items": {
+   "21358": {
+    "limited": false,
+    "name": "Pattern Soul Pouch",
+    "price": 12000,
+    "prof": "Tailoring",
+    "rep": null
+   },
+   "253665": {
+    "limited": false,
+    "name": "Pattern Linen Reagent Bag",
+    "price": 150,
+    "prof": "Tailoring",
+    "rep": null
+   },
+   "253668": {
+    "limited": false,
+    "name": "Pattern Woolen Reagent Bag",
+    "price": 250,
+    "prof": "Tailoring",
+    "rep": null
+   },
+   "7088": {
+    "limited": false,
+    "name": "Pattern Crimson Silk Robe",
+    "price": 5000,
+    "prof": "Tailoring",
+    "rep": null
+   }
+  },
+  "map": 2548,
+  "name": "Stitch Pinwizzle",
+  "side": "both",
+  "sub": "Powderfuse Port",
+  "t": 1796091961,
+  "x": 77.3,
+  "y": 51.4,
+  "zone": "Riverglades"
+ },
  "2805": {
   "items": {
    "16084": {
@@ -387,6 +427,60 @@
   "x": 62.8,
   "y": 38.2,
   "zone": "The Barrens"
+ },
+ "4225": {
+  "items": {
+   "252783": {
+    "limited": false,
+    "name": "Pattern Mystic Medium Armor Kit",
+    "price": 500,
+    "prof": "Leatherworking",
+    "rep": null
+   },
+   "252784": {
+    "limited": false,
+    "name": "Pattern Forceful Medium Armor Kit",
+    "price": 500,
+    "prof": "Leatherworking",
+    "rep": null
+   },
+   "252811": {
+    "limited": false,
+    "name": "Pattern Mystic Heavy Armor Kit",
+    "price": 2000,
+    "prof": "Leatherworking",
+    "rep": null
+   },
+   "252812": {
+    "limited": false,
+    "name": "Pattern Forceful Heavy Armor Kit",
+    "price": 2000,
+    "prof": "Leatherworking",
+    "rep": null
+   },
+   "277716": {
+    "limited": false,
+    "name": "Pattern Light Leather Reagent Bag",
+    "price": 150,
+    "prof": "Leatherworking",
+    "rep": null
+   },
+   "7451": {
+    "limited": false,
+    "name": "Pattern Green Whelp Bracers",
+    "price": 2800,
+    "prof": "Leatherworking",
+    "rep": null
+   }
+  },
+  "map": 1457,
+  "name": "Saenorion",
+  "side": "alliance",
+  "sub": "Craftsmen's Terrace",
+  "t": 1796071644,
+  "x": 63.8,
+  "y": 21.9,
+  "zone": "Darnassus"
  },
  "4897": {
   "items": {
