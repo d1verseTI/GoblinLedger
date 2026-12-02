@@ -20,10 +20,29 @@
   "name": "Lorelae Wintersong",
   "side": "both",
   "sub": "Nighthaven",
-  "t": 1795831553,
+  "t": 1796152465,
   "x": 48.2,
   "y": 40.2,
   "zone": "Moonglade"
+ },
+ "12942": {
+  "items": {
+   "15725": {
+    "limited": false,
+    "name": "Pattern Wicked Leather Gauntlets",
+    "price": 12000,
+    "prof": "Leatherworking",
+    "rep": null
+   }
+  },
+  "map": 1422,
+  "name": "Leonard Porter",
+  "side": "alliance",
+  "sub": "Chillwind Camp",
+  "t": 1796156819,
+  "x": 43.1,
+  "y": 84.3,
+  "zone": "Western Plaguelands"
  },
  "1347": {
   "items": {
@@ -119,8 +138,8 @@
   "name": "Micha Yance",
   "side": "alliance",
   "sub": "Southshore",
-  "t": 1795355590,
-  "x": 49,
+  "t": 1796159680,
+  "x": 48.9,
   "y": 55.1,
   "zone": "Hillsbrad Foothills"
  },
@@ -359,9 +378,28 @@
   "name": "Hammon Karwn",
   "side": "alliance",
   "sub": "Refuge Pointe",
-  "t": 1795725953,
+  "t": 1796159853,
   "x": 46.5,
-  "y": 47.3,
+  "y": 47.4,
+  "zone": "Arathi Highlands"
+ },
+ "2812": {
+  "items": {
+   "6056": {
+    "limited": false,
+    "name": "Recipe Frost Protection Potion",
+    "price": 2000,
+    "prof": "Alchemy",
+    "rep": null
+   }
+  },
+  "map": 1417,
+  "name": "Drovnar Strongbrew",
+  "side": "alliance",
+  "sub": "Refuge Pointe",
+  "t": 1796160665,
+  "x": 46.3,
+  "y": 47.1,
   "zone": "Arathi Highlands"
  },
  "2814": {
@@ -378,9 +416,9 @@
   "name": "Narj Deepslice",
   "side": "alliance",
   "sub": "Refuge Pointe",
-  "t": 1795725745,
+  "t": 1796159883,
   "x": 45.5,
-  "y": 47.6,
+  "y": 47.5,
   "zone": "Arathi Highlands"
  },
  "2843": {
@@ -427,6 +465,39 @@
   "x": 62.8,
   "y": 38.2,
   "zone": "The Barrens"
+ },
+ "3537": {
+  "items": {
+   "5772": {
+    "limited": false,
+    "name": "Pattern Red Woolen Bag",
+    "price": 500,
+    "prof": "Tailoring",
+    "rep": null
+   },
+   "6377": {
+    "limited": false,
+    "name": "Formula Enchant Boots - Minor Agility",
+    "price": 1000,
+    "prof": "Enchanting",
+    "rep": null
+   },
+   "7362": {
+    "limited": false,
+    "name": "Pattern Earthen Leather Shoulders",
+    "price": 2000,
+    "prof": "Leatherworking",
+    "rep": null
+   }
+  },
+  "map": 1424,
+  "name": "Zixil",
+  "side": "both",
+  "sub": "Southshore",
+  "t": 1796159622,
+  "x": 50.4,
+  "y": 50.8,
+  "zone": "Hillsbrad Foothills"
  },
  "4225": {
   "items": {
