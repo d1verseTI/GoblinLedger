@@ -20,9 +20,9 @@
   "name": "Lorelae Wintersong",
   "side": "both",
   "sub": "Nighthaven",
-  "t": 1796152465,
+  "t": 1796262755,
   "x": 48.2,
-  "y": 40.2,
+  "y": 40.3,
   "zone": "Moonglade"
  },
  "12942": {
@@ -190,7 +190,7 @@
   "name": "Jaquilina Dramet",
   "side": "both",
   "sub": "Nesingwary's Expedition",
-  "t": 1795631271,
+  "t": 1796254965,
   "x": 35.8,
   "y": 10.7,
   "zone": "Stranglethorn Vale"
@@ -829,8 +829,8 @@
   "name": "Corporal Bluth",
   "side": "alliance",
   "sub": "Rebel Camp",
-  "t": 1795631693,
-  "x": 37.9,
+  "t": 1796257123,
+  "x": 38,
   "y": 3,
   "zone": "Stranglethorn Vale"
  },
