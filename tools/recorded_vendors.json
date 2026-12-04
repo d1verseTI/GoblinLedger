@@ -190,8 +190,8 @@
   "name": "Jaquilina Dramet",
   "side": "both",
   "sub": "Nesingwary's Expedition",
-  "t": 1796254965,
-  "x": 35.8,
+  "t": 1796332853,
+  "x": 35.7,
   "y": 10.7,
   "zone": "Stranglethorn Vale"
  },
@@ -426,7 +426,7 @@
    "12162": {
     "limited": false,
     "name": "Plans Hardened Iron Shortsword",
-    "price": 3000,
+    "price": 3158,
     "prof": "Blacksmithing",
     "rep": null
    }
@@ -435,7 +435,7 @@
   "name": "Jutak",
   "side": "both",
   "sub": "Booty Bay",
-  "t": 1795384786,
+  "t": 1796348406,
   "x": 27.5,
   "y": 77.5,
   "zone": "Stranglethorn Vale"

@@ -2,10 +2,10 @@
 -- Vendors marked "ledger" were recorded in game by GoblinLedger (our own data).
 -- Vendors marked "fojji" come from FojjiCore_Professions by Fojji, copied with permission. Fojji credits:
 -- seemeta.com (recipes), Wowhead, MetaForge and QuestieDB (vendors, NPC spots), wow-professions.com, warcraft.wiki.gg.
--- Fojji data build 1.60.1.70532; built 2026-12-03: 76 recorded vendor entries, 541 from Fojji's list.
+-- Fojji data build 1.60.1.70532; built 2026-12-04: 76 recorded vendor entries, 541 from Fojji's list.
 local _, ns = ...
 ns.VendorDB = {
-    built = "2026-12-03",
+    built = "2026-12-04",
     -- { recipeItemID, spellName, profession, skill,
     --   { {npc, zone, price, side, limited, rep, mapID, x, y, town, npcID, src, t}, ... } }   (false = unknown)
     recipes = {
@@ -50,9 +50,9 @@ ns.VendorDB = {
         { 276952, "Azure Skyforged Chainmail", "Blacksmithing", 60, { {"Vayn Moongaze", "Zephras Isle", 1315, "both", false, "Honored with Nightclaw Druids", 2521, 63.8, 36, false, 254151, "fojji", 0} } },
         { 276956, "Azure Skyforged Legguards", "Blacksmithing", 60, { {"Vayn Moongaze", "Zephras Isle", 1315, "both", false, "Honored with Nightclaw Druids", 2521, 63.8, 36, false, 254151, "fojji", 0} } },
         { 10858, "Solid Iron Maul", "Blacksmithing", 155, { {"Jannos Ironwill", "Arathi Highlands", 3000, "alliance", false, false, 1417, 46, 47.7, "Refuge Pointe", 1471, "ledger", 1795725751}, {"Jazzrik", "Badlands", 3000, "horde", true, false, 1418, 42.5, 52.5, false, 9179, "fojji", 0}, {"Muuran", "Desolace", 3000, "horde", true, false, 1443, 55.6, 56.5, "Ghost Walker Post", 8878, "fojji", 0} } },
-        { 12162, "Hardened Iron Shortsword", "Blacksmithing", 160, { {"Jutak", "Stranglethorn Vale", 3000, "both", false, false, 1434, 27.5, 77.5, "Booty Bay", 2843, "ledger", 1795384786}, {"Kaita Deepforge", "Stormwind City", 3000, "alliance", false, false, 1453, 63.3, 37.7, "Dwarven District", 5512, "ledger", 1795989433}, {"Sumi", "Orgrimmar", 3000, "horde", true, false, 1454, 82.6, 24, false, 3356, "fojji", 0} } },
+        { 12162, "Hardened Iron Shortsword", "Blacksmithing", 160, { {"Kaita Deepforge", "Stormwind City", 3000, "alliance", false, false, 1453, 63.3, 37.7, "Dwarven District", 5512, "ledger", 1795989433}, {"Sumi", "Orgrimmar", 3000, "horde", true, false, 1454, 82.6, 24, false, 3356, "fojji", 0}, {"Jutak", "Stranglethorn Vale", 3158, "both", false, false, 1434, 27.5, 77.5, "Booty Bay", 2843, "ledger", 1796348406} } },
         { 12163, "Moonsteel Broadsword", "Blacksmithing", 180, { {"Zarena Cromwind", "Stranglethorn Vale", 4400, "both", true, false, 1434, 28.3, 75.5, "Booty Bay", 2482, "fojji", 0} } },
-        { 12164, "Massive Iron Axe", "Blacksmithing", 185, { {"Vharr", "Stranglethorn Vale", 4400, "horde", true, false, 1434, 32.4, 28, "Grom'gol", 1146, "fojji", 0}, {"Jaquilina Dramet", "Stranglethorn Vale", 4632, "both", false, false, 1434, 35.8, 10.7, "Nesingwary's Expedition", 2483, "ledger", 1796254965} } },
+        { 12164, "Massive Iron Axe", "Blacksmithing", 185, { {"Vharr", "Stranglethorn Vale", 4400, "horde", true, false, 1434, 32.4, 28, "Grom'gol", 1146, "fojji", 0}, {"Jaquilina Dramet", "Stranglethorn Vale", 4632, "both", false, false, 1434, 35.7, 10.7, "Nesingwary's Expedition", 2483, "ledger", 1796332853} } },
         { 6047, "Golden Scale Coif", "Blacksmithing", 190, { {"Krinkle Goodsteel", "Tanaris", 4400, "both", true, false, 1446, 51.5, 28.8, "Gadgetzan", 5411, "fojji", 0} } },
         { 7995, "Mithril Plate Bracers", "Blacksmithing", 215, { {"Gharash", "Swamp of Sorrows", 6000, "horde", true, false, 1435, 45.5, 51.4, "Stonard", 8176, "fojji", 0}, {"Harggan", "The Hinterlands", 6000, "alliance", true, false, 1425, 13.4, 44.1, "Aerie Peak", 8161, "fojji", 0} } },
         { 8030, "Ebon Shiv", "Blacksmithing", 255, { {"Magnus Frostwake", "Western Plaguelands", 10000, "both", false, false, 1422, 68.1, 77.6, "Caer Darrow", 11278, "fojji", 0} } },
