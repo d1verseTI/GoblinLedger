@@ -324,6 +324,32 @@
   "y": 51.4,
   "zone": "Riverglades"
  },
+ "2672": {
+  "items": {
+   "253665": {
+    "limited": false,
+    "name": "Pattern Linen Reagent Bag",
+    "price": 158,
+    "prof": "Tailoring",
+    "rep": null
+   },
+   "253668": {
+    "limited": false,
+    "name": "Pattern Woolen Reagent Bag",
+    "price": 263,
+    "prof": "Tailoring",
+    "rep": null
+   }
+  },
+  "map": 1434,
+  "name": "Cowardly Crosby",
+  "side": "both",
+  "sub": "Wild Shore",
+  "t": 1796417076,
+  "x": 27,
+  "y": 82.5,
+  "zone": "Stranglethorn Vale"
+ },
  "2805": {
   "items": {
    "16084": {
@@ -435,8 +461,8 @@
   "name": "Jutak",
   "side": "both",
   "sub": "Booty Bay",
-  "t": 1796348406,
-  "x": 27.5,
+  "t": 1796433781,
+  "x": 27.4,
   "y": 77.5,
   "zone": "Stranglethorn Vale"
  },
@@ -552,6 +578,25 @@
   "x": 63.8,
   "y": 21.9,
   "zone": "Darnassus"
+ },
+ "4782": {
+  "items": {
+   "18046": {
+    "limited": false,
+    "name": "Recipe Tender Wolf Steak",
+    "price": 12000,
+    "prof": "Cooking",
+    "rep": null
+   }
+  },
+  "map": 1425,
+  "name": "Truk Wildbeard",
+  "side": "alliance",
+  "sub": "Wildhammer Keep",
+  "t": 1796412962,
+  "x": 14.4,
+  "y": 42.4,
+  "zone": "The Hinterlands"
  },
  "4897": {
   "items": {
@@ -711,6 +756,25 @@
   "y": 6.7,
   "zone": "Ironforge"
  },
+ "5411": {
+  "items": {
+   "6047": {
+    "limited": false,
+    "name": "Plans Golden Scale Coif",
+    "price": 4632,
+    "prof": "Blacksmithing",
+    "rep": null
+   }
+  },
+  "map": 1446,
+  "name": "Krinkle Goodsteel",
+  "side": "both",
+  "sub": "Gadgetzan",
+  "t": 1796426475,
+  "x": 51.5,
+  "y": 28.8,
+  "zone": "Tanaris"
+ },
  "5483": {
   "items": {
    "21099": {
@@ -851,6 +915,91 @@
   "t": 1795378702,
   "x": 52.5,
   "y": 27.9,
+  "zone": "Tanaris"
+ },
+ "7852": {
+  "items": {
+   "7451": {
+    "limited": false,
+    "name": "Pattern Green Whelp Bracers",
+    "price": 2800,
+    "prof": "Leatherworking",
+    "rep": null
+   },
+   "8385": {
+    "limited": false,
+    "name": "Pattern Turtle Scale Gloves",
+    "price": 3500,
+    "prof": "Leatherworking",
+    "rep": null
+   }
+  },
+  "map": 1444,
+  "name": "Pratt McGrubben",
+  "side": "alliance",
+  "sub": "Feathermoon Stronghold",
+  "t": 1796425071,
+  "x": 30.6,
+  "y": 42.7,
+  "zone": "Feralas"
+ },
+ "8137": {
+  "items": {
+   "13939": {
+    "limited": false,
+    "name": "Recipe Spotted Yellowtail",
+    "price": 16842,
+    "prof": "Cooking",
+    "rep": null
+   },
+   "13942": {
+    "limited": false,
+    "name": "Recipe Grilled Squid",
+    "price": 16842,
+    "prof": "Cooking",
+    "rep": null
+   },
+   "13945": {
+    "limited": false,
+    "name": "Recipe Nightfin Soup",
+    "price": 21053,
+    "prof": "Cooking",
+    "rep": null
+   },
+   "13946": {
+    "limited": false,
+    "name": "Recipe Poached Sunscale Salmon",
+    "price": 21053,
+    "prof": "Cooking",
+    "rep": null
+   }
+  },
+  "map": 1446,
+  "name": "Gikkix",
+  "side": "both",
+  "sub": "Steamwheedle Port",
+  "t": 1796432516,
+  "x": 66.6,
+  "y": 22.1,
+  "zone": "Tanaris"
+ },
+ "8139": {
+  "items": {
+   "16767": {
+    "limited": false,
+    "name": "Recipe Undermine Clam Chowder",
+    "price": 3158,
+    "prof": "Cooking",
+    "rep": null
+   }
+  },
+  "map": 1446,
+  "name": "Jabbey",
+  "side": "both",
+  "sub": "Steamwheedle Port",
+  "t": 1796423000,
+  "x": 67,
+  "y": 22,
   "zone": "Tanaris"
  },
  "8150": {
